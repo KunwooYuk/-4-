@@ -12,7 +12,8 @@ skills/duksung-ai-pharm-pptx/
     ├── wordwrap.py     # 한글 단어 단위 줄바꿈 처리
     └── render.ps1      # (Windows) PowerPoint로 슬라이드를 PNG로 내보내 시각 점검
 output/
-└── 덕성여대_AI신약학과_소개_20261210.pptx   # 스킬로 만든 결과물
+├── 덕성여대_AI신약학과_소개_20261210.pptx   # 스킬로 만든 결과물
+└── 덕성여대_AI신약학과_소개_20261210.pdf    # 같은 내용의 PDF (GitHub에서 바로 미리보기 가능)
 ```
 
 ## 규칙 요약
